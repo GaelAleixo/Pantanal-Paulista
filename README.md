@@ -77,9 +77,9 @@ Colunas esperadas na planilha: `Carimbo de data/hora`, `Nome do Evento`, `Catego
 Dois manuais acompanham o projeto e foram entregues à empresa:
 
 - **Manual de Atualização do Site** (Google Docs): guia passo a passo para a pessoa responsável por manter o site, mesmo sem saber programar. Cobre contas e acessos, edição pelo navegador, receitas (aprovar eventos, editar textos de municípios, trocar fotos, incluir ou remover município, vídeo, menu e rodapé, buscas de hospedagem e restaurantes, formulários), chaves e integrações, publicação automática, rotina de manutenção, solução de problemas, segurança e privacidade, glossário e anexos com modelos de código, checklists e endereços.
-- **Manual de Marca** (Google Slides e PDF): identidade visual do site, com logo e favicon, paleta de cores e contrastes, tipografia, layout e espaçamento, iconografia, componentes, voz e conteúdo, imagens e acessibilidade.
+- **[Manual de Marca (PDF)](docs/Manual-de-Marca-Pantanal-Paulista.pdf)** (também em Google Slides): identidade visual do site, com logo e favicon, paleta de cores e contrastes, tipografia, layout e espaçamento, iconografia, componentes, voz e conteúdo, imagens e acessibilidade.
 
-Os manuais ficam no Google Drive do projeto, com acesso compartilhado com a empresa. Para consultar, solicite o link à equipe responsável.
+O Manual de Marca está na pasta [`docs/`](docs/). O Manual de Atualização fica no Google Drive do projeto, compartilhado com a empresa; para consultar, solicite o link à equipe responsável.
 
 ## Tecnologias
 
